@@ -1,0 +1,1347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>School of Hard Knocks | Apply for 1:1 Brand Growth Coaching</title>
+  <meta name="description" content="We help business owners build Instagram and YouTube channels that generate leads, clients, and authority — without spending a dollar on ads." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #faf7f4;
+      --surface:   #f3ede6;
+      --card:      #ffffff;
+      --card-hover:#fdf9f6;
+      --border:    rgba(180,120,60,0.15);
+      --border-hi: rgba(180,120,60,0.3);
+      --accent:    #c2621a;
+      --accent-2:  #e07b30;
+      --accent-lt: rgba(194,98,26,0.1);
+      --text:      #1a1209;
+      --muted:     #8a7560;
+      --muted-lt:  #5c4a33;
+      --success:   #2d7a4f;
+      --danger:    #c0392b;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── UTILITIES ── */
+    .container { max-width: 840px; margin: 0 auto; padding: 0 24px; }
+    .container--wide { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+    section { padding: 80px 0; }
+
+    h2.section-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(30px, 5vw, 46px);
+      line-height: 1.05;
+      letter-spacing: 0.02em;
+      margin-bottom: 16px;
+    }
+    h2.section-title span { color: var(--accent-2); }
+
+    .section-label {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+      margin-bottom: 14px;
+    }
+
+    .section-intro {
+      font-size: 16px;
+      color: var(--muted-lt);
+      max-width: 560px;
+      line-height: 1.7;
+      margin-bottom: 48px;
+    }
+
+    /* ── TOPBAR ── */
+    .topbar {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      color: #fff;
+      text-align: center;
+      padding: 11px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+    .topbar strong { font-weight: 800; }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250,247,244,0.94);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 60px;
+    }
+    .nav-logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 20px;
+      letter-spacing: 0.08em;
+      color: var(--text);
+    }
+    .nav-logo span { color: var(--accent-2); }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: opacity 0.15s;
+    }
+    .nav-cta:hover { opacity: 0.88; }
+
+    /* ── HERO ── */
+    .hero {
+      padding: 72px 0 60px;
+      text-align: center;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-lt);
+      color: var(--accent-2);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border: 1px solid rgba(194,98,26,0.25);
+      border-radius: 100px;
+      padding: 6px 18px;
+      margin-bottom: 28px;
+    }
+    .hero-eyebrow .dot {
+      width: 6px; height: 6px;
+      background: var(--success);
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(0.8); }
+    }
+
+    .hero h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(48px, 8vw, 86px);
+      font-weight: 400;
+      line-height: 0.98;
+      letter-spacing: 0.02em;
+      max-width: 760px;
+      margin: 0 auto 24px;
+    }
+    .hero h1 .line-muted { color: var(--muted); }
+    .hero h1 .line-accent { color: var(--accent-2); }
+
+    .hero-sub {
+      font-size: 18px;
+      color: var(--muted-lt);
+      max-width: 540px;
+      margin: 0 auto 44px;
+      line-height: 1.65;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 700;
+      padding: 17px 36px;
+      border-radius: 12px;
+      text-decoration: none;
+      letter-spacing: 0.01em;
+      transition: transform 0.15s, box-shadow 0.15s;
+      box-shadow: 0 0 40px rgba(194,98,26,0.25);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 60px rgba(194,98,26,0.4);
+    }
+    .btn-primary svg { width: 18px; height: 18px; }
+
+    .hero-fine {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .hero-fine strong { color: var(--muted-lt); }
+
+    /* ── PROOF BAR ── */
+    .proof-bar {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 0;
+    }
+    .proof-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .proof-stat { text-align: center; }
+    .proof-stat .num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 34px;
+      color: var(--accent-2);
+      display: block;
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .proof-stat .lbl {
+      font-size: 12px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .proof-div { width: 1px; height: 44px; background: var(--border); }
+
+    /* ── VIDEO SECTION ── */
+    .video-section { padding: 72px 0 64px; }
+    .video-section h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(28px, 4.5vw, 42px);
+      line-height: 1.1;
+      max-width: 600px;
+      margin-bottom: 8px;
+    }
+    .video-section h2 span { color: var(--accent-2); }
+
+    .vsl-wrap {
+      position: relative;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      aspect-ratio: 16 / 9;
+      max-width: 800px;
+      margin: 0 auto;
+      cursor: pointer;
+      transition: border-color 0.2s;
+    }
+    .vsl-wrap:hover { border-color: var(--border-hi); }
+
+    .vsl-thumb {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, #2b1a08 0%, #3d2410 50%, #2b1a08 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .vsl-bg-text {
+      position: absolute;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(80px, 14vw, 160px);
+      color: rgba(224,123,48,0.08);
+      letter-spacing: 0.05em;
+      white-space: nowrap;
+      user-select: none;
+      pointer-events: none;
+    }
+    .play-btn {
+      position: relative;
+      width: 80px; height: 80px;
+      background: var(--accent);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 0 16px rgba(194,98,26,0.1);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .vsl-wrap:hover .play-btn {
+      transform: scale(1.08);
+      box-shadow: 0 0 0 20px rgba(108,99,255,0.2);
+    }
+    .play-btn svg { width: 30px; height: 30px; fill: #fff; margin-left: 4px; }
+    .vsl-caption {
+      position: relative;
+      font-size: 14px;
+      color: rgba(255,255,255,0.7);
+      text-align: center;
+      letter-spacing: 0.01em;
+    }
+    .vsl-note {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 16px;
+    }
+
+    /* ── PROBLEM ── */
+    .problem-section { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .problem-intro {
+      font-size: 17px;
+      color: var(--muted-lt);
+      max-width: 620px;
+      line-height: 1.75;
+      margin-bottom: 40px;
+    }
+    .problem-list { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+    .problem-list li {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+    }
+    .problem-list li .icon {
+      font-size: 22px;
+      flex-shrink: 0;
+      margin-top: 2px;
+      width: 40px; height: 40px;
+      background: rgba(248,113,113,0.1);
+      border: 1px solid rgba(248,113,113,0.2);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .problem-list li .content strong {
+      display: block;
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .problem-list li .content p { font-size: 14px; color: var(--muted-lt); line-height: 1.55; }
+
+    .problem-pivot {
+      margin-top: 48px;
+      background: var(--card);
+      border: 1px solid rgba(194,98,26,0.25);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    .problem-pivot p {
+      font-size: 18px;
+      line-height: 1.7;
+      color: var(--text);
+    }
+    .problem-pivot p span { color: var(--accent-2); font-weight: 600; }
+
+    /* ── HOW IT WORKS ── */
+    .steps { display: flex; flex-direction: column; gap: 24px; }
+    .step {
+      display: grid;
+      grid-template-columns: 56px 1fr;
+      gap: 24px;
+      align-items: flex-start;
+    }
+    .step-num {
+      width: 56px; height: 56px;
+      background: var(--accent-lt);
+      border: 1px solid rgba(194,98,26,0.25);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 24px;
+      color: var(--accent-2);
+      flex-shrink: 0;
+    }
+    .step-body h3 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .step-body p { font-size: 15px; color: var(--muted-lt); line-height: 1.65; }
+
+    /* ── WHO THIS IS FOR ── */
+    .for-section { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .for-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    @media (max-width: 640px) { .for-grid { grid-template-columns: 1fr; } }
+    .for-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    .for-card.good { border-color: rgba(52,211,153,0.25); }
+    .for-card.bad  { border-color: rgba(248,113,113,0.2); }
+    .for-card-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .for-card-head .badge {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 100px;
+    }
+    .for-card.good .badge { background: rgba(52,211,153,0.12); color: var(--success); }
+    .for-card.bad  .badge { background: rgba(248,113,113,0.1);  color: var(--danger); }
+    .for-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .for-list li {
+      font-size: 15px;
+      color: var(--muted-lt);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      line-height: 1.5;
+    }
+    .for-list li .check {
+      flex-shrink: 0;
+      width: 18px; height: 18px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+      font-size: 11px;
+    }
+    .for-card.good .check { background: rgba(52,211,153,0.15); color: var(--success); }
+    .for-card.bad  .check { background: rgba(248,113,113,0.12); color: var(--danger); }
+
+    /* ── OFFER ── */
+    .offer-section h2 { margin-bottom: 8px; }
+    .offer-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+    @media (max-width: 720px) { .offer-grid { grid-template-columns: 1fr; } }
+    .offer-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      transition: border-color 0.2s;
+    }
+    .offer-card:hover { border-color: var(--border-hi); }
+    .offer-card.featured {
+      border-color: rgba(194,98,26,0.3);
+      background: rgba(194,98,26,0.03);
+      position: relative;
+    }
+    .featured-badge {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--accent);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 14px;
+      border-radius: 100px;
+      white-space: nowrap;
+    }
+    .offer-icon {
+      font-size: 28px;
+      margin-bottom: 14px;
+    }
+    .offer-card h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 22px;
+      letter-spacing: 0.02em;
+      margin-bottom: 8px;
+    }
+    .offer-card p {
+      font-size: 14px;
+      color: var(--muted-lt);
+      line-height: 1.6;
+      margin-bottom: 18px;
+    }
+    .offer-card ul { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+    .offer-card ul li {
+      font-size: 13px;
+      color: rgba(242,242,242,0.8);
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      line-height: 1.45;
+    }
+    .offer-card ul li::before {
+      content: '';
+      flex-shrink: 0;
+      width: 14px; height: 14px;
+      background: var(--success);
+      border-radius: 50%;
+      margin-top: 3px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23faf7f4' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+      background-size: 9px;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+
+    /* ── RESULTS ── */
+    .results-section { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .results-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    @media (max-width: 600px) { .results-grid { grid-template-columns: 1fr; } }
+    .result-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+    }
+    .result-card.featured-result { border-color: rgba(194,98,26,0.25); }
+    .result-stat {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 42px;
+      color: var(--accent-2);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .result-label {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .result-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .result-card p { font-size: 14px; color: var(--muted-lt); line-height: 1.6; }
+    .result-name {
+      margin-top: 16px;
+      font-size: 13px;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials h2 { margin-bottom: 8px; }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    @media (max-width: 640px) { .testimonials-grid { grid-template-columns: 1fr; } }
+    .testi-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+    }
+    .testi-stars {
+      display: flex;
+      gap: 3px;
+      margin-bottom: 14px;
+    }
+    .testi-stars span { color: var(--accent-2); font-size: 16px; }
+    .testi-card blockquote {
+      font-size: 15px;
+      color: rgba(242,242,242,0.85);
+      line-height: 1.7;
+      flex: 1;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+    .testi-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .testi-avatar {
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      background: var(--accent-lt);
+      border: 1px solid rgba(194,98,26,0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 18px;
+      color: var(--accent-2);
+      flex-shrink: 0;
+    }
+    .testi-author-info .name { font-size: 14px; font-weight: 700; }
+    .testi-author-info .title { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+    /* ── COMPARISON ── */
+    .comparison-section { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .compare-table thead tr { background: var(--card); }
+    .compare-table th {
+      padding: 16px 20px;
+      font-size: 13px;
+      font-weight: 700;
+      text-align: left;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+    }
+    .compare-table th.sos {
+      color: var(--accent-2);
+      background: rgba(194,98,26,0.04);
+    }
+    .compare-table td {
+      padding: 16px 20px;
+      font-size: 14px;
+      border-bottom: 1px solid var(--border);
+      background: var(--card);
+    }
+    .compare-table td.sos { background: rgba(194,98,26,0.03); }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table td .tag-yes {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: var(--success);
+      font-weight: 600;
+      font-size: 13px;
+    }
+    .compare-table td .tag-no {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: var(--danger);
+      font-size: 13px;
+    }
+
+    /* ── CTA SECTION ── */
+    .cta-section {
+      text-align: center;
+      padding: 96px 0;
+    }
+    .cta-section h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(36px, 6vw, 64px);
+      line-height: 1;
+      margin-bottom: 20px;
+    }
+    .cta-section h2 span { color: var(--accent-2); }
+    .cta-section p {
+      font-size: 17px;
+      color: var(--muted-lt);
+      max-width: 480px;
+      margin: 0 auto 40px;
+      line-height: 1.7;
+    }
+    .cta-box {
+      background: var(--card);
+      border: 1px solid rgba(194,98,26,0.25);
+      border-radius: 24px;
+      padding: 48px 40px;
+      max-width: 560px;
+      margin: 0 auto;
+      box-shadow: 0 0 80px rgba(194,98,26,0.1);
+    }
+    .cta-box h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 28px;
+      letter-spacing: 0.03em;
+      margin-bottom: 8px;
+    }
+    .cta-box p {
+      font-size: 15px;
+      color: var(--muted-lt);
+      margin-bottom: 28px;
+    }
+    .spots-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(248,113,113,0.1);
+      color: var(--danger);
+      border: 1px solid rgba(248,113,113,0.25);
+      border-radius: 100px;
+      padding: 6px 16px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .spots-dot { width: 6px; height: 6px; background: var(--danger); border-radius: 50%; }
+    .cta-checklist { list-style: none; text-align: left; display: flex; flex-direction: column; gap: 10px; margin-bottom: 32px; }
+    .cta-checklist li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: rgba(242,242,242,0.85);
+    }
+    .cta-checklist li::before {
+      content: '';
+      width: 18px; height: 18px;
+      flex-shrink: 0;
+      background: var(--success);
+      border-radius: 50%;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23faf7f4' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+      background-size: 10px;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+    .cta-fine {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 16px;
+      line-height: 1.6;
+    }
+    .cta-fine a { color: var(--muted-lt); }
+
+    /* ── FAQ ── */
+    .faq-section { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .faq-list { display: flex; flex-direction: column; gap: 12px; }
+    .faq-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .faq-item summary {
+      padding: 22px 24px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      list-style: none;
+      user-select: none;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-arrow { font-size: 18px; color: var(--muted); transition: transform 0.2s; flex-shrink: 0; }
+    .faq-item[open] .faq-arrow { transform: rotate(180deg); }
+    .faq-item[open] { border-color: var(--border-hi); }
+    .faq-answer {
+      padding: 0 24px 22px;
+      font-size: 15px;
+      color: var(--muted-lt);
+      line-height: 1.75;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 0;
+      text-align: center;
+    }
+    .footer-logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 22px;
+      letter-spacing: 0.08em;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+    .footer-logo span { color: var(--accent-2); }
+    footer p {
+      font-size: 13px;
+      color: var(--muted);
+      max-width: 480px;
+      margin: 0 auto 16px;
+      line-height: 1.6;
+    }
+    footer .links { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; }
+    footer .links a { font-size: 12px; color: var(--muted); text-decoration: none; }
+    footer .links a:hover { color: var(--muted-lt); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 480px) {
+      .nav-cta { display: none; }
+      .cta-box { padding: 32px 20px; }
+      .compare-table { font-size: 13px; }
+      .compare-table th, .compare-table td { padding: 12px 14px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <strong>Limited availability</strong> — We only accept 5 new clients per month. Applications close when spots fill.
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">School of <span>Hard Knocks</span></div>
+    <a href="#apply" class="nav-cta">
+      Apply Now
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-eyebrow">
+      <span class="dot"></span>
+      Applications open — limited spots this month
+    </div>
+    <h1>
+      Your Brand Should<br>
+      <span class="line-accent">Print Clients.</span><br>
+      <span class="line-muted">Not Just Followers.</span>
+    </h1>
+    <p class="hero-sub">
+      We give business owners a complete organic growth system on Instagram and YouTube — built by my team, running in your name, generating inbound leads without a dollar in ad spend.
+    </p>
+    <div class="hero-cta-group">
+      <a href="#apply" class="btn-primary">
+        Apply for 1:1 Coaching
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <p class="hero-fine">Takes 4 minutes. We review every application personally. <strong>No pitch call required to apply.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF BAR -->
+<div class="proof-bar">
+  <div class="container">
+    <div class="proof-bar-inner">
+      <div class="proof-stat">
+        <span class="num">200+</span>
+        <span class="lbl">Business Owners Scaled</span>
+      </div>
+      <div class="proof-div"></div>
+      <div class="proof-stat">
+        <span class="num">$0</span>
+        <span class="lbl">Ad Spend Required</span>
+      </div>
+      <div class="proof-div"></div>
+      <div class="proof-stat">
+        <span class="num">4.8x</span>
+        <span class="lbl">Avg. Follower Growth</span>
+      </div>
+      <div class="proof-div"></div>
+      <div class="proof-stat">
+        <span class="num">90</span>
+        <span class="lbl">Days to First Results</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- VIDEO SECTION -->
+<section class="video-section">
+  <div class="container">
+    <p class="section-label">Watch First</p>
+    <h2>See Exactly How We <span>Build Your Channel</span> from Scratch</h2>
+    <p class="section-intro">This 8-minute walkthrough shows you the exact system we use, the results it creates, and whether you're the right fit for our program.</p>
+    <div class="vsl-wrap" id="vsl">
+      <div class="vsl-thumb">
+        <span class="vsl-bg-text">SCALE</span>
+        <div class="play-btn">
+          <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        </div>
+        <p class="vsl-caption">Watch: How School of Scaling Works (8 min)</p>
+      </div>
+    </div>
+    <p class="vsl-note">Watch the full video before applying — it answers 90% of the questions we get.</p>
+  </div>
+</section>
+
+<!-- PROBLEM SECTION -->
+<section class="problem-section">
+  <div class="container">
+    <p class="section-label">The Problem</p>
+    <h2 class="section-title">Why Most Business Owners <span>Never Break Through</span> on Social</h2>
+    <p class="problem-intro">
+      You're not bad at business. You're not uninteresting. You just weren't given a system that actually converts attention into clients. Here's what's holding most people back:
+    </p>
+    <ul class="problem-list">
+      <li>
+        <div class="icon">📉</div>
+        <div class="content">
+          <strong>Posting without strategy</strong>
+          <p>Publishing content that looks good but never pulls in leads — because it isn't built around your buyer's journey.</p>
+        </div>
+      </li>
+      <li>
+        <div class="icon">🎯</div>
+        <div class="content">
+          <strong>Chasing vanity metrics</strong>
+          <p>Optimizing for likes and reach when the real game is converting a stranger into a paying client in 7–14 days.</p>
+        </div>
+      </li>
+      <li>
+        <div class="icon">⚙️</div>
+        <div class="content">
+          <strong>No repeatable system</strong>
+          <p>Every week is a blank slate. No content engine, no hook library, no proven funnel — just effort with no compounding return.</p>
+        </div>
+      </li>
+      <li>
+        <div class="icon">💸</div>
+        <div class="content">
+          <strong>Burning budget on ads to compensate</strong>
+          <p>Throwing money at Meta to make up for an organic strategy that isn't working — a cycle that never builds real brand equity.</p>
+        </div>
+      </li>
+      <li>
+        <div class="icon">⏳</div>
+        <div class="content">
+          <strong>Inconsistency kills momentum</strong>
+          <p>Going hard for 3 weeks, burning out, going dark for 2 months. The algorithm and your audience both punish this pattern.</p>
+        </div>
+      </li>
+    </ul>
+    <div class="problem-pivot">
+      <p>
+        There's nothing wrong with your offer or your expertise.<br>
+        <span>The problem is the infrastructure</span> — or the lack of it.
+        That's exactly what we build for you.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
+  <div class="container">
+    <p class="section-label">The System</p>
+    <h2 class="section-title">How We Turn Your Brand Into a <span>Lead Engine</span></h2>
+    <p class="section-intro">A done-with-you system — my team in your corner every step of the way.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-body">
+          <h3>Brand Audit + Growth Blueprint</h3>
+          <p>We diagnose your current presence and build a 90-day platform strategy tailored to your offer, audience, and business goals. No generic templates — everything maps to your conversion path.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-body">
+          <h3>Content Architecture & Hook System</h3>
+          <p>We install a proven hook library, content pillars, and video scripting frameworks that are engineered to stop the scroll and move viewers toward becoming clients — not just fans.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-body">
+          <h3>Channel Build & Optimization</h3>
+          <p>My team optimizes your Instagram and YouTube profiles from the ground up — thumbnails, bio, SEO, pinned posts, channel structure — so every touchpoint builds credibility on contact.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <div class="step-body">
+          <h3>Weekly 1:1 Coaching + Live Feedback</h3>
+          <p>Direct access to my team every week. We review your content, adjust your strategy in real time, and give you the feedback loop that most creators don't get until they're already 6-figures in.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">05</div>
+        <div class="step-body">
+          <h3>Conversion Layer + Client Acquisition</h3>
+          <p>We wire your content into a call-booking and DM conversion system so the attention you earn actually turns into revenue — not just a bigger following that still doesn't pay your bills.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO THIS IS FOR -->
+<section class="for-section">
+  <div class="container">
+    <p class="section-label">Is This You?</p>
+    <h2 class="section-title">We're Selective. Here's <span>Who We Work With.</span></h2>
+    <p class="section-intro">We don't take every applicant. This works best for a specific type of business owner — and we only want to work with people we can actually get results for.</p>
+    <div class="for-grid">
+      <div class="for-card good">
+        <div class="for-card-head">
+          <div class="badge">This is for you if...</div>
+        </div>
+        <ul class="for-list">
+          <li><span class="check">✓</span> You sell a high-ticket offer ($1K+) and need qualified inbound leads</li>
+          <li><span class="check">✓</span> You have real expertise but struggle to communicate it online</li>
+          <li><span class="check">✓</span> You're willing to show up consistently — you just need the system</li>
+          <li><span class="check">✓</span> You want a long-term organic engine, not a short-term ad hack</li>
+          <li><span class="check">✓</span> You're ready to invest seriously in your brand</li>
+        </ul>
+      </div>
+      <div class="for-card bad">
+        <div class="for-card-head">
+          <div class="badge">This is NOT for you if...</div>
+        </div>
+        <ul class="for-list">
+          <li><span class="check">✗</span> You want overnight results without putting in the work</li>
+          <li><span class="check">✗</span> You don't have a proven offer or paying clients yet</li>
+          <li><span class="check">✗</span> You're only looking for follower count with no revenue goal</li>
+          <li><span class="check">✗</span> You've decided social media "just doesn't work" and want us to prove it to you</li>
+          <li><span class="check">✗</span> You're unwilling to appear on camera in any capacity</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section class="offer-section">
+  <div class="container">
+    <p class="section-label">What You Get</p>
+    <h2 class="section-title">Everything Inside the <span>Coaching Program</span></h2>
+    <p class="section-intro">This isn't a course you watch alone. It's a fully supported build — strategy, execution, and accountability all in one place.</p>
+    <div class="offer-grid">
+      <div class="offer-card featured">
+        <div class="featured-badge">Core Deliverable</div>
+        <div class="offer-icon">🏗️</div>
+        <h3>Done-With-You Brand Build</h3>
+        <p>We build your content engine alongside you — not a template handed off on day one.</p>
+        <ul>
+          <li>Custom 90-day growth roadmap</li>
+          <li>Profile optimization (IG + YouTube)</li>
+          <li>Hook & content system installation</li>
+          <li>Thumbnail and visual brand direction</li>
+          <li>SEO + discoverability setup</li>
+        </ul>
+      </div>
+      <div class="offer-card">
+        <div class="offer-icon">📞</div>
+        <h3>Weekly 1:1 Calls</h3>
+        <p>Direct access to our coaching team on a recurring basis — not just one onboarding call.</p>
+        <ul>
+          <li>Weekly strategy + content review</li>
+          <li>Real-time feedback on every piece</li>
+          <li>Accountability check-ins</li>
+          <li>Rapid iteration on what's working</li>
+        </ul>
+      </div>
+      <div class="offer-card">
+        <div class="offer-icon">💬</div>
+        <h3>Community + Direct Access</h3>
+        <p>You're never stuck waiting for the next call to get unblocked.</p>
+        <ul>
+          <li>Private community access</li>
+          <li>Direct Slack/DM support channel</li>
+          <li>Guest expert training sessions</li>
+          <li>Peer accountability network</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="results-section">
+  <div class="container">
+    <p class="section-label">Proof It Works</p>
+    <h2 class="section-title">Real People. <span>Real Numbers.</span></h2>
+    <p class="section-intro">These aren't curated outliers. These are the types of outcomes our clients generate when they follow the system.</p>
+    <div class="results-grid">
+      <div class="result-card featured-result">
+        <div class="result-stat">0 → 14K</div>
+        <div class="result-label">Instagram Followers in 4 Months</div>
+        <h3>From invisible to authority in a $30K coaching niche</h3>
+        <p>Business coach went from zero online presence to consistent 10-15 booked calls per month, all organic, within one quarter of joining.</p>
+        <p class="result-name">— Business Coach, Financial Planning Niche</p>
+      </div>
+      <div class="result-card">
+        <div class="result-stat">$42K</div>
+        <div class="result-label">In New Revenue from Organic Content</div>
+        <h3>YouTube channel became the #1 sales driver in 90 days</h3>
+        <p>Agency owner stopped running ads entirely after his YouTube content started converting better than his $8K/month ad budget ever did.</p>
+        <p class="result-name">— Marketing Agency Owner</p>
+      </div>
+      <div class="result-card">
+        <div class="result-stat">3.2M</div>
+        <div class="result-label">Views on a Single Reel Strategy</div>
+        <h3>One piece of content. Months of inbound leads.</h3>
+        <p>Online fitness coach used our hook framework to create a reel that went viral and drove 400+ DM inquiries over a 6-week period.</p>
+        <p class="result-name">— Online Fitness Coach</p>
+      </div>
+      <div class="result-card">
+        <div class="result-stat">8 → 60</div>
+        <div class="result-label">Booked Calls Per Month (Organic Only)</div>
+        <h3>No ads. No cold outreach. Just content that converts.</h3>
+        <p>Consultant went from manually scraping leads to fielding 60 inbound applications per month — and raised his prices by 40% in the process.</p>
+        <p class="result-name">— B2B Consultant, HR Tech</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="container">
+    <p class="section-label">What Clients Say</p>
+    <h2 class="section-title">Don't Take Our Word for It</h2>
+    <p class="section-intro">From first-timers to 7-figure operators — here's what working with us actually looks and feels like.</p>
+    <div class="testimonials-grid">
+      <div class="testi-card">
+        <div class="testi-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <blockquote>"I was posting every day and getting nowhere. Three weeks into School of Scaling's program I landed two $5K clients directly from Instagram DMs. The hook system alone was worth ten times what I paid."</blockquote>
+        <div class="testi-author">
+          <div class="testi-avatar">JM</div>
+          <div class="testi-author-info">
+            <div class="name">James M.</div>
+            <div class="title">Executive Coach · Toronto</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <blockquote>"I spent $40K on ads before finding this program. We shut them off completely after month two. My organic content now brings in better quality leads than any paid campaign I ever ran."</blockquote>
+        <div class="testi-author">
+          <div class="testi-avatar">SR</div>
+          <div class="testi-author-info">
+            <div class="name">Sofia R.</div>
+            <div class="title">Agency Owner · Miami</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <blockquote>"The weekly calls are unlike anything else I've tried. Real feedback, real strategy adjustments, real accountability. My YouTube channel went from 200 to 11,000 subscribers in six months."</blockquote>
+        <div class="testi-author">
+          <div class="testi-avatar">DK</div>
+          <div class="testi-author-info">
+            <div class="name">Daniel K.</div>
+            <div class="title">SaaS Founder · Austin</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <blockquote>"I was convinced social media wasn't for B2B. Gabriel proved me wrong inside the first 30 days. We now close 40% of the leads that come through LinkedIn and Instagram — and we're not running a single ad."</blockquote>
+        <div class="testi-author">
+          <div class="testi-avatar">NK</div>
+          <div class="testi-author-info">
+            <div class="name">Natasha K.</div>
+            <div class="title">B2B Consultant · New York</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON -->
+<section class="comparison-section">
+  <div class="container">
+    <p class="section-label">The Difference</p>
+    <h2 class="section-title">School of Scaling vs <span>Everything Else</span></h2>
+    <p class="section-intro">Most programs give you information. We give you a system with humans behind it.</p>
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>What You Need</th>
+          <th>DIY / Courses</th>
+          <th>Ad Agencies</th>
+          <th class="sos">School of Scaling</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Custom strategy for your offer</td>
+          <td><span class="tag-no">✗ Generic frameworks</span></td>
+          <td><span class="tag-no">✗ Paid media only</span></td>
+          <td class="sos"><span class="tag-yes">✓ Built around your business</span></td>
+        </tr>
+        <tr>
+          <td>Weekly human feedback</td>
+          <td><span class="tag-no">✗ None</span></td>
+          <td><span class="tag-no">✗ Quarterly reports</span></td>
+          <td class="sos"><span class="tag-yes">✓ Every single week</span></td>
+        </tr>
+        <tr>
+          <td>Compounding organic growth</td>
+          <td><span class="tag-no">✗ Maybe, eventually</span></td>
+          <td><span class="tag-no">✗ Stops when budget stops</span></td>
+          <td class="sos"><span class="tag-yes">✓ Builds equity month-over-month</span></td>
+        </tr>
+        <tr>
+          <td>Direct client acquisition</td>
+          <td><span class="tag-no">✗ Teaches concepts, not conversion</span></td>
+          <td><span class="tag-no">✗ Traffic only</span></td>
+          <td class="sos"><span class="tag-yes">✓ Wired to your booking system</span></td>
+        </tr>
+        <tr>
+          <td>Works without ad spend</td>
+          <td><span class="tag-no">✗ Still need distribution</span></td>
+          <td><span class="tag-no">✗ That's the whole model</span></td>
+          <td class="sos"><span class="tag-yes">✓ 100% organic system</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- CTA / APPLY -->
+<section class="cta-section" id="apply">
+  <div class="container">
+    <p class="section-label">Apply Now</p>
+    <h2>Ready to Build a Brand That <span>Earns While You Sleep?</span></h2>
+    <p>We take this seriously — and we only take clients we believe we can get results for. Fill out the application and our team reviews it within 24 hours.</p>
+    <div class="cta-box">
+      <div class="spots-badge">
+        <span class="spots-dot"></span>
+        Only 5 spots available this month
+      </div>
+      <h3>Submit Your Application</h3>
+      <p>Takes 4 minutes. No sales call required to apply. We'll reach out with next steps.</p>
+      <ul class="cta-checklist">
+        <li>Custom 90-day growth strategy included</li>
+        <li>Direct weekly access to our team</li>
+        <li>Organic growth — zero ad spend required</li>
+        <li>Results or we keep working until you have them</li>
+      </ul>
+      <a href="#" class="btn-primary" style="width:100%; justify-content:center; font-size:17px; padding:19px 36px;">
+        Apply for a Spot
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <p class="cta-fine">
+        By applying you agree to our <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.<br>
+        We do not guarantee earnings. Individual results depend on effort, market, and consistency.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="container">
+    <p class="section-label">FAQ</p>
+    <h2 class="section-title">Questions We Get <span>Every Time</span></h2>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>
+          How long before I see real results?
+          <span class="faq-arrow">↓</span>
+        </summary>
+        <div class="faq-answer">
+          Most clients see meaningful traction — increased profile visits, DM inquiries, or booked calls — within the first 30–60 days. Significant follower growth and consistent lead flow typically kicks in between days 60 and 90. Organic growth compounds over time; the earlier you start, the more powerful it becomes.
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>
+          Do I need to already have an audience?
+          <span class="faq-arrow">↓</span>
+        </summary>
+        <div class="faq-answer">
+          No. Many of our best client outcomes started from zero or near-zero. What you need is a real offer, genuine expertise, and the willingness to show up consistently. We provide the system; you provide the substance.
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>
+          How much time do I need to commit each week?
+          <span class="faq-arrow">↓</span>
+        </summary>
+        <div class="faq-answer">
+          Plan for 3–5 hours per week minimum — 1 hour for your coaching call, 2–4 hours for content creation and engagement. We make this as efficient as possible. Our systems eliminate the guesswork so you're not wasting time figuring out what to post.
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>
+          I've tried building on social before and it didn't work. Why is this different?
+          <span class="faq-arrow">↓</span>
+        </summary>
+        <div class="faq-answer">
+          Because most advice teaches you to create content — not to convert it. We build your entire growth system around one goal: getting qualified leads for your offer. Every hook, every content pillar, every profile optimization is pointed at your revenue target, not your follower count.
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>
+          What platforms do you focus on?
+          <span class="faq-arrow">↓</span>
+        </summary>
+        <div class="faq-answer">
+          Primarily Instagram and YouTube — the two platforms with the highest ROI for business owners looking to generate leads organically. Depending on your niche, we may also incorporate LinkedIn or TikTok as secondary channels.
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>
+          Is there a guarantee?
+          <span class="faq-arrow">↓</span>
+        </summary>
+        <div class="faq-answer">
+          We don't guarantee specific earnings — no ethical program does. What we guarantee is our commitment: we stay in it with you until you're seeing results. We don't just hand you a course and disappear. Our team is on your side every single week.
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-logo">School of <span>Hard Knocks</span></div>
+    <p>
+      We help business owners build Instagram and YouTube channels that generate leads, authority, and clients — without a dollar in ad spend.
+    </p>
+    <div class="links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Earnings Disclaimer</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
